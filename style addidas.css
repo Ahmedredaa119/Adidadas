@@ -1,0 +1,118 @@
+*{
+  padding: 0;
+  margin: 0;
+  font-family: sans-serif;
+  
+}
+body{
+  background: linear-gradient(#111,#222);
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+}
+body::after{
+  content:'' ;
+  width: 100%;
+  height:100%;
+  background: red;
+  position: absolute;
+  clip-path: circle(30% at right 70%);
+  z-index: -1;
+  
+}
+.container{
+  width: 80%;
+  height: 80%;
+  background:rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  overflow:hidden;
+  
+}
+nav{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 80%;
+  margin: auto;
+  padding: 20px 0;
+}
+nav .logo{
+  color:  #ffffff;
+  text-decoration: none;
+  font-size: 32px;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-weight: 700;
+}
+nav ul li{
+  display: inline-block;
+  margin: 0 6px;
+}
+nav ul li a{
+color:     #ffffff  ;
+   text-decoration: none;
+  font-size: 22px;
+  font-weight: 500;
+}
+nav ul li a:hover{
+  color:  #ff0000;
+}
+.contant{
+  display: flex;
+   align-items: center;
+  justify-content: space-between;
+  height: 100%;
+  width: 80%;
+  margin: auto;
+}
+.contant text{
+  color: #510b0b ;
+  width: 40%;
+
+  
+}
+.contant text h2{
+  font-size: 4opx;
+  text-transform: uppercase;
+  font-weight: 700;
+  letter-spacing: 2px; 
+}
+.contant text p{
+  font-size: 18;
+  line-height: 25px;
+  margin:10px 0;
+  text-transform: uppercase;
+  letter-spacing:1px;
+ 
+}
+div h2{
+  text-transform: uppercase;
+}
+.contant .image{
+  width:40%;
+}
+.contant .image img{
+  width: 400px;
+  border-radius: 50%;
+  }
+  @media(min-width:950px)and(max-width:1150px){
+     .contant .image img{
+    width: 330px;
+  }
+}
+@media(max-width:950px){
+  .contant, nav{
+    flex-direction: column;
+    justify-content:center;
+    
+  }
+  .contant .image, .contant .text{
+    width:125%;
+  }
+  body::after{
+    clip-path: circle(50% at bottom);
+  }
+}
